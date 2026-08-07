@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanNest Store | Moda, Tecnologia e Lifestyle</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">URBANNEST</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header-actions">
+      <input class="search" type="search" placeholder="Buscar" aria-label="Buscar">
+      <button class="cart" onclick="openCart()" aria-label="Carrinho">🛒</button>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div>
+      <h1>Seu estilo começa aqui.</h1>
+      <p>Moda, tecnologia e acessórios cuidadosamente selecionados para transformar sua experiência de compra.</p>
+      <a href="#produtos" class="btn">Comprar Agora</a>
+    </div>
+  </section>
+
+  <section id="produtos">
+    <h2 class="titulo">Produtos em Destaque</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="photo"><img src="assets/camiseta.svg" alt="Camiseta Premium"></div>
+        <div class="card-content">
+          <h3>Camiseta Premium</h3>
+          <p>100% algodão, confortável e moderna.</p>
+          <div class="price">R$ 79,90</div>
+          <button onclick="comprar('Camiseta Premium')">Comprar</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo"><img src="assets/tenis.svg" alt="Tênis Urban"></div>
+        <div class="card-content">
+          <h3>Tênis Urban</h3>
+          <p>Ideal para o dia a dia com máximo conforto.</p>
+          <div class="price">R$ 299,90</div>
+          <button onclick="comprar('Tênis Urban')">Comprar</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo"><img src="assets/smartphone.svg" alt="Smartphone X12"></div>
+        <div class="card-content">
+          <h3>Smartphone X12</h3>
+          <p>Desempenho, câmera incrível e bateria duradoura.</p>
+          <div class="price">R$ 2.399,00</div>
+          <button onclick="comprar('Smartphone X12')">Comprar</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo"><img src="assets/notebook.svg" alt="Notebook Ultra"></div>
+        <div class="card-content">
+          <h3>Notebook Ultra</h3>
+          <p>Perfeito para trabalho, estudos e lazer.</p>
+          <div class="price">R$ 4.799,00</div>
+          <button onclick="comprar('Notebook Ultra')">Comprar</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo"><img src="assets/relogio.svg" alt="Relógio Smart"></div>
+        <div class="card-content">
+          <h3>Relógio Smart</h3>
+          <p>Monitoramento de saúde e notificações inteligentes.</p>
+          <div class="price">R$ 599,90</div>
+          <button onclick="comprar('Relógio Smart')">Comprar</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo"><img src="assets/jaqueta.svg" alt="Jaqueta Street"></div>
+        <div class="card-content">
+          <h3>Jaqueta Street</h3>
+          <p>Estilo urbano com acabamento premium.</p>
+          <div class="price">R$ 229,90</div>
+          <button onclick="comprar('Jaqueta Street')">Comprar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="sobre">
+      <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" alt="Sobre UrbanNest">
+      <div>
+        <h2>Sobre a UrbanNest</h2>
+        <p>A UrbanNest nasceu com o objetivo de oferecer uma experiência de compra simples, segura e moderna. Trabalhamos com produtos de qualidade, preços competitivos e atendimento próximo ao cliente.</p>
+        <p>Nossa missão é conectar pessoas às melhores tendências em moda, tecnologia e lifestyle, garantindo entregas rápidas, suporte eficiente e total transparência durante toda a compra.</p>
+      </div>
+    </div>
+
+    <div class="info">
+      <div class="caixa">
+        <h3>🚚</h3>
+        <h4>Entrega Rápida</h4>
+        <p>Envio para todo o Brasil.</p>
+      </div>
+      <div class="caixa">
+        <h3>🔒</h3>
+        <h4>Pagamento Seguro</h4>
+        <p>Ambiente protegido.</p>
+      </div>
+      <div class="caixa">
+        <h3>⭐</h3>
+        <h4>Produtos Selecionados</h4>
+        <p>Qualidade garantida.</p>
+      </div>
+      <div class="caixa">
+        <h3>💬</h3>
+        <h4>Suporte</h4>
+        <p>Atendimento de segunda a sábado.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2 class="titulo">Fale Conosco</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-content">
+          <h3>Entre em Contato</h3>
+          <form>
+            <input type="text" placeholder="Nome" required>
+            <input type="email" placeholder="E-mail" required>
+            <textarea placeholder="Mensagem" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h2>UrbanNest Store</h2>
+    <p>Moda • Tecnologia • Lifestyle</p>
+    <p>📍 São Paulo - SP</p>
+    <p>📞 (11) 99999-9999</p>
+    <p>✉ contato@urbannest.com</p>
+    <p>© 2026 UrbanNest. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

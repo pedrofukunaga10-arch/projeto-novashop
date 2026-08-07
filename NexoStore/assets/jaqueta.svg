@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <linearGradient id="g-jkt" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f9f0"/>
+    </linearGradient>
+    <filter id="ds" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <g transform="translate(140,50)">
+    <g filter="url(#ds)">
+      <path d="M40 40 L220 40 L260 140 L220 260 L40 260 L0 140 Z" fill="#111"/>
+      <!-- bolsos -->
+      <rect x="74" y="140" width="44" height="56" rx="6" fill="#0f0f0f" opacity="0.95"/>
+      <rect x="166" y="140" width="44" height="56" rx="6" fill="#0f0f0f" opacity="0.95"/>
+      <!-- zíper -->
+      <rect x="140" y="72" width="8" height="136" fill="#d1d1d1" rx="4"/>
+      <rect x="64" y="120" width="132" height="88" fill="url(#g-jkt)" rx="10"/>
+    </g>
+    <g transform="translate(0,320)">
+      <text x="120" y="36" font-family="Montserrat, sans-serif" font-size="28" fill="#222" text-anchor="middle">Jaqueta Street</text>
+    </g>
+  </g>
+</svg>

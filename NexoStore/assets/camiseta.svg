@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <linearGradient id="g-shirt" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#e6fdf2" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="ds" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="28" flood-color="#000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <g transform="translate(120,70)">
+    <g filter="url(#ds)">
+      <!-- corpo da camiseta -->
+      <path d="M100 20 L220 20 L260 80 L260 180 L220 220 L100 220 L60 180 L60 80 Z" fill="url(#g-shirt)" stroke="#d6eae1" stroke-width="4"/>
+      <!-- mangas -->
+      <path d="M60 80 q-30 10 -40 40 v20 q8 25 40 30" fill="rgba(0,0,0,0.03)"/>
+      <path d="M260 80 q30 10 40 40 v20 q-8 25 -40 30" fill="rgba(0,0,0,0.03)"/>
+      <!-- gola -->
+      <path d="M140 20 q20 30 60 0" fill="#ffffff" opacity="0.06"/>
+      <!-- bolso/logo -->
+      <rect x="170" y="110" width="54" height="32" rx="6" fill="#00a878" opacity="0.98"/>
+      <!-- pequenas dobras -->
+      <path d="M110 180 q40 18 120 0" stroke="#e9f4ef" stroke-width="2" fill="none" opacity="0.9"/>
+    </g>
+    <g transform="translate(0,260)">
+      <text x="0" y="36" font-family="Montserrat, sans-serif" font-size="26" fill="#222">Camiseta Premium</text>
+    </g>
+  </g>
+</svg>

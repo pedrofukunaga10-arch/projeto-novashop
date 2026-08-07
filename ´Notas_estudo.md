@@ -17,3 +17,10 @@ Um projeto de software envolve planejamento, desenvolvimento, testes e entrega d
 ### 3. Importância do Escopo para a NovaWeb Studio
 
 Definir o escopo antes de começar evita mudanças durante o desenvolvimento. Isso reduz retrabalho, ajuda a equipe a se organizar e evita atrasos na entrega do software.
+
+
+# O que é uma EAP (Estrutura Analítica de Projeto) simplificada para desenvolvimento de software e qual a diferença entre uma EAP e uma lista de tarefas?
+
+Uma EAP (Estrutura Analítica do Projeto) simplificada para desenvolvimento de software é uma forma de dividir o projeto em partes menores e organizadas, como planejamento, desenvolvimento, testes e documentação.
+
+A diferença é que a EAP mostra a estrutura e as etapas do projeto, enquanto uma lista de tarefas apenas relaciona atividades que precisam ser feitas, sem necessariamente mostrar como elas se organizam dentro do projeto.

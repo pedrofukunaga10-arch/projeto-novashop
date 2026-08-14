@@ -1,25 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="g-jkt" x1="0" x2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#e8f9f0"/>
+    <linearGradient id="bg6" x1="110" y1="90" x2="700" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F9FF"/>
+      <stop offset="1" stop-color="#E7EEF9"/>
     </linearGradient>
-    <filter id="ds" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000" flood-opacity="0.14"/>
+    <linearGradient id="jacket" x1="250" y1="250" x2="560" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F2937"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" rx="40" fill="url(#bg6)"/>
+  <circle cx="635" cy="165" r="82" fill="#DDE9FF"/>
+  <circle cx="180" cy="650" r="120" fill="#EEF4FF"/>
+
+  <g filter="url(#shadow)">
+    <path d="M280 220L350 180H450L520 220L565 330L530 340L495 275L450 300V625C450 646 433 663 412 663H388C367 663 350 646 350 625V300L305 275L270 340L235 330L280 220Z" fill="url(#jacket)" stroke="#CED8EA" stroke-width="8"/>
+    <path d="M335 300L400 350L465 300" stroke="#D0D9E6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M350 340V610" stroke="#D0D9E6" stroke-width="10" stroke-linecap="round"/>
+    <path d="M450 340V610" stroke="#D0D9E6" stroke-width="10" stroke-linecap="round"/>
+    <path d="M300 380H500" stroke="#D0D9E6" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="400" cy="380" r="24" fill="#4F46E5" opacity="0.9"/>
+  </g>
+
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-opacity="0.14" flood-color="#0F172A"/>
     </filter>
   </defs>
-  <g transform="translate(140,50)">
-    <g filter="url(#ds)">
-      <path d="M40 40 L220 40 L260 140 L220 260 L40 260 L0 140 Z" fill="#111"/>
-      <!-- bolsos -->
-      <rect x="74" y="140" width="44" height="56" rx="6" fill="#0f0f0f" opacity="0.95"/>
-      <rect x="166" y="140" width="44" height="56" rx="6" fill="#0f0f0f" opacity="0.95"/>
-      <!-- zíper -->
-      <rect x="140" y="72" width="8" height="136" fill="#d1d1d1" rx="4"/>
-      <rect x="64" y="120" width="132" height="88" fill="url(#g-jkt)" rx="10"/>
-    </g>
-    <g transform="translate(0,320)">
-      <text x="120" y="36" font-family="Montserrat, sans-serif" font-size="28" fill="#222" text-anchor="middle">Jaqueta Street</text>
-    </g>
-  </g>
 </svg>

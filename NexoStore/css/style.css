@@ -174,9 +174,11 @@ section {
 }
 
 .photo img{
-  width: 86%;
+  width: 100%;
   height: 220px;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
 }
 
 /* .real-photo-wrap and .real-photo removed — kept for history */

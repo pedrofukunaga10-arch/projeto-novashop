@@ -367,3 +367,77 @@ Esses conhecimentos serão utilizados para finalizar a documentação do Projeto
 🚧 Projeto em fase de organização e preparação para a codificação HTML.
 
 O repositório será mantido organizado para receber os arquivos e códigos das próximas etapas do desenvolvimento.
+
+#
+# Aula 01 — Introdução à Web e Linguagens de Marcação
+
+## Parte 1 — Engenharia Reversa de Sintaxe
+
+### 1. Qual dos trechos foca estritamente na semântica personalizada de dados?
+
+O **Trecho C (XML)**.
+
+O XML permite criar tags personalizadas para organizar, transportar e armazenar dados. Ele não tem como objetivo principal definir como essas informações serão exibidas visualmente na tela.
+
+### 2. Pensando em produtividade para documentar um código no repositório, qual sintaxe é mais eficiente e limpa?
+
+O **Markdown**.
+
+O Markdown possui uma sintaxe simples, leve e fácil de escrever. É muito utilizado para documentação técnica e arquivos `README.md`, principalmente em plataformas como GitHub e GitLab.
+
+### 3. Se fosse necessário criar a página principal de uma loja virtual, qual opção seria obrigatoriamente a base estrutural?
+
+O **HTML5**.
+
+O HTML5 é responsável pela estrutura das páginas Web, organizando elementos como títulos, parágrafos, seções, imagens, menus e outros conteúdos.
+
+---
+
+# Parte 2 — Auditoria de Infraestrutura Real
+
+## 1. Consulta de Valores de Mercado
+
+O valor para registrar um domínio `.com.br` no Registro.br é de **R$ 40,00 por 1 ano**.
+
+Existe desconto para períodos maiores. Para **5 anos**, o valor é de **R$ 184,00**, enquanto pagar cinco anos separadamente custaria R$ 200,00. Portanto, existe uma economia de R$ 16,00 no registro de 5 anos.
+
+## 2. Rastreamento de IP — DNS na prática
+
+Foi utilizado o comando:
+
+```bash
+ping senai.br
+```
+
+O endereço IPv4 atualmente associado ao domínio `senai.br` é:
+
+**191.233.16.218**
+
+Esse endereço corresponde ao registro IPv4 (registro A) atualmente publicado para `senai.br`.
+
+## 3. Ferramenta Whois
+
+Domínio pesquisado:
+
+**globo.com.br**
+186.192.83.5
+
+### Informações encontradas:
+
+* **Entidade/Empresa:** Globo Comunicação e Participações S.A.
+* **Data de criação:** 25/10/1996
+* **Data de expiração:** 25/10/2029
+* **Servidor DNS 1:** `ns01.oghost.com.br`
+* **Servidor DNS 2:** `ns02.oghost.com.br`
+* **Servidor DNS 3:** `ns03.oghost.com.br`
+* **Servidor DNS 4:** `ns04.oghost.com.br`
+
+Os dados de Whois/RDAP consultados mostram a empresa titular, as datas de registro e expiração e os quatro servidores DNS responsáveis pelo domínio.
+
+---
+
+# Conclusão
+
+Nesta atividade foi possível compreender as diferenças entre HTML, XML e Markdown e identificar a finalidade de cada linguagem de marcação. Também foi possível entender, na prática, a relação entre domínio, DNS, endereço IP e servidores DNS.
+
+A utilização do comando `ping` mostrou como um nome de domínio pode ser relacionado a um endereço IPv4, enquanto a consulta Whois permitiu analisar informações de registro e infraestrutura de um domínio real.

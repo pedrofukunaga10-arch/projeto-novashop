@@ -1,0 +1,64 @@
+header nav {
+    background-color: #6c69c7;
+    border-radius: 10px;
+}
+
+header nav ul {
+    list-style: none;
+    height: 30px;
+    display: flex;
+    padding: 0;
+    justify-content: center;
+}
+
+header nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+header nav a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #1812b4;;
+}
+   
+   
+main {
+    background-color:rgb(113, 113, 221);
+    padding:5px;
+    
+}
+
+main table {
+    width: 400px;  
+    border: 1px solid; 
+}
+
+main table td, main table th {
+    border: 1px solid;
+}
+
+main table td img:hover{
+    width:150px;
+}
+
+main table th {
+    background-color:rgb(255, 255, 253);
+    color:rgb(0, 0, 0);
+    border: 1px solid 
+    padding: 10px;
+}
+
+
+
+footer {
+    background-color: #FFD8 
+    color  aquamarine;
+    padding: 5px;
+    text-align:  center;
+
+}

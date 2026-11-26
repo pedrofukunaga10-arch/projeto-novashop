@@ -1,0 +1,59 @@
+
+<!--
+Descricao: Exercício de Login - HTML e CSS
+nome_arquivo: index.html
+nome_exercicio: Formulário de Login
+nome_aluno: Pedro Fukunaga Silva Fernandes
+email_aluno: pedro.fernandes5@portalsesisp.org.br
+turma: 2°A ensino médio
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+    <script src="login.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <section class="login-box">
+            <h1>Bem-vindo!</h1>
+            <p class="subtitulo">Entre na sua conta</p>
+
+            <form id="formLogin">
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email"
+                        placeholder="Robsonsenni818@gmail.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                        placeholder="Digite sua senha"
+                        minlength="6" required>
+                </div>
+
+                <div class="opcoes">
+                    <a href="#" id="recuperar">Esqueceu a senha?</a>
+                </div>
+
+                <p id="mensagem"></p>
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <p class="cadastro">
+                Não tem uma conta?
+                <a href="#" id="cadastrar">Cadastre-se</a>
+            </p>
+
+        </section>
+    </main>
+
+</body>
+</html>

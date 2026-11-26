@@ -1,0 +1,159 @@
+
+/*
+Turma: 2°A
+email_aluno: pedro.fernandes5@portalsesisp.org.br
+Nome: Pedro Fukunaga Silva Fernandes
+Atividade: Aula 16 - Integração de Componentes de Interface
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f9;
+    color: #222;
+}
+
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.formulario,
+.tabela {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+h2 {
+    color: #17365d;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #7eb6ee;
+}
+
+.botoes {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #1769aa;
+    color: white;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#botaoNovo {
+    background-color: #666;
+}
+
+.tabela-responsiva {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #17365d;
+    color: white;
+}
+
+tbody tr {
+    cursor: pointer;
+}
+
+tbody tr:hover {
+    background-color: #e8f2fc;
+}
+
+tbody tr.selecionado {
+    background-color: #cfe5ff;
+}
+
+.editar {
+    margin: 0;
+}
+
+#mensagem {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    .formulario,
+    .tabela {
+        padding: 15px;
+    }
+}

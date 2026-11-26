@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | UrbanNest Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">URBANNEST</a>
+    <nav>
+      <a href="index.html#inicio">Início</a>
+      <a href="index.html#produtos">Produtos</a>
+      <a href="index.html#sobre">Sobre</a>
+      <a href="contato.html" aria-current="page">Contato</a>
+    </nav>
+    <div class="header-actions">
+      <a class="cart" href="index.html#produtos" aria-label="Voltar para a loja">🛍️ Loja</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="contato">
+      <div class="contato-cabecalho">
+        <span class="contato-eyebrow">Atendimento UrbanNest</span>
+        <h1>Entre em contato conosco</h1>
+        <p>Estamos prontos para tirar suas dúvidas, ajudar com seu pedido e ouvir suas sugestões.</p>
+      </div>
+      <div class="contato-layout">
+        <div class="contato-info">
+          <h2>Fale com a nossa equipe</h2>
+          <p>Escolha o canal mais conveniente. Respondemos de segunda a sábado, das 9h às 18h.</p>
+          <div class="contato-canais">
+            <a href="mailto:robsonsenni818@gmail.com" class="contato-canal">
+              <strong>✉ E-mail</strong>
+              <span>robsonsenni818@gmail.com</span>
+            </a>
+            <a href="tel:+5517981523383" class="contato-canal">
+              <strong>☎ Telefone</strong>
+              <span>(17) 98152-3383</span>
+            </a>
+            <a href="https://wa.me/5517981523383" class="contato-canal" target="_blank" rel="noopener">
+              <strong>◉ WhatsApp</strong>
+              <span>Fale pelo WhatsApp</span>
+            </a>
+          </div>
+          <div class="contato-horario">
+            <strong>Horário de atendimento</strong>
+            <span>Segunda a sábado · 9h às 18h</span>
+          </div>
+        </div>
+        <div class="contato-formulario">
+          <h2>Envie uma mensagem</h2>
+          <form id="contato-form">
+            <div class="contato-campos">
+              <label>Nome<input type="text" name="nome" placeholder="Seu nome" autocomplete="name" required></label>
+              <label>E-mail<input type="email" name="email" placeholder="seu@email.com" autocomplete="email" required></label>
+            </div>
+            <label>Assunto<input type="text" name="assunto" placeholder="Como podemos ajudar?" required></label>
+            <label>Mensagem<textarea name="mensagem" placeholder="Escreva sua mensagem" required></textarea></label>
+            <button type="submit">Enviar mensagem</button>
+            <p class="contato-status" id="contato-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>UrbanNest Store</h2>
+    <p>Moda • Tecnologia • Lifestyle</p>
+    <p>📍 São Paulo - SP</p>
+    <p>📞 (17) 98152-3383</p>
+    <p>✉ robsonsenni818@gmail.com</p>
+    <p>© 2026 UrbanNest. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+
+<!--
+Descricao: Aula 15 - JavaScript aplicado a Formulários
+nome_arquivo: index.html
+nome_exercicio: Desafio - Formulário de Cadastro
+nome_aluno: Pedro Fukunaga Silva Fernandes
+email_aluno: pedro.fernandes5@portalsesisp.org.br
+turma: 2°A EM
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aula 15 - Cadastro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Formulário de Cadastro</h1>
+
+        <div id="alerta" class="alerta" role="status" hidden></div>
+
+        <form id="formCadastro" onsubmit="return cadastrar(event)">
+
+            <label for="nome">Nome completo:</label>
+            <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Digite seu nome"
+                required
+            >
+
+            <label for="email">E-mail:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Digite seu e-mail"
+                required
+            >
+
+            <label for="telefone">Telefone:</label>
+            <input
+                type="tel"
+                id="telefone"
+                name="telefone"
+                placeholder="Digite seu telefone"
+                required
+            >
+
+            <label for="senha">Senha:</label>
+            <input
+                type="password"
+                id="senha"
+                name="senha"
+                placeholder="Crie uma senha com 6 caracteres"
+                minlength="6"
+                required
+            >
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

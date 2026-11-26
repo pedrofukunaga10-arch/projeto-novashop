@@ -1,0 +1,209 @@
+<!--
+Descricao: Portfólio pessoal
+nome_arquivo: index.html
+nome_projeto: Portfólio pessoal em HTML e CSS
+nome_aluno: Pedro Fukunaga Silva Fernandes
+email_aluno: pedro.fernandes5@portalsesisp.org.br
+turma: 2°A
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-weight: normal;
+        }
+
+        body {
+            margin: 0;
+            padding: 32px 20px;
+            background-color: #ffdf3f;
+            color: #332500;
+            font-family: Arial, sans-serif;
+        }
+
+        header, footer, main {
+            width: min(100%, 980px);
+            margin: 0;
+        }
+
+        header, footer {
+            text-align: left;
+        }
+
+        header {
+            margin-bottom: 24px;
+        }
+
+        header h1 {
+            margin-bottom: 8px;
+            font-weight: normal;
+            text-align: center;
+        }
+
+        .quadro {
+            margin: 20px 0;
+            padding: 22px;
+            background-color: #ffdf3f;
+            border: 1px solid black;
+        }
+
+        .quadro h2, .quadro h3 {
+            margin-top: 0;
+        }
+
+        .links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 12px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .links li {
+            display: block;
+            padding: 0;
+            border: 0;
+            background-color: transparent;
+            color: #332500;
+            text-align: left;
+        }
+
+        h1, h2, h3, h4, strong {
+            font-weight: normal;
+        }
+
+        .capitais {
+            padding-left: 24px;
+            line-height: 1.8;
+        }
+
+        .emojis {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 18px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .emoji-quadro {
+            padding: 0;
+            border: 0;
+            background-color: transparent;
+            text-align: left;
+        }
+
+        .emoji-quadro h4 {
+            margin: 0 0 10px;
+            font-size: 18px;
+        }
+
+        .fotos {
+            margin: 20px 0;
+            padding: 0;
+            border: 0;
+            background-color: transparent;
+        }
+
+        img {
+            display: block;
+            width: 120px;
+            height: 120px;
+            margin: 0;
+            object-fit: cover;
+        }
+
+        video {
+            display: block;
+            width: 320px;
+            max-width: 100%;
+            margin: 0;
+        }
+
+        .legenda-movimento {
+            width: 320px;
+            max-width: 100%;
+            margin: 14px 0;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .legenda-movimento span {
+            display: inline-block;
+            padding: 0 2px 2px;
+            border-bottom: 1px solid blue;
+            font-size: 14px;
+            animation: andar 3s linear infinite alternate;
+        }
+
+        @keyframes andar {
+            from {
+                transform: translateX(-90px);
+            }
+            to {
+                transform: translateX(90px);
+            }
+        }
+
+        footer {
+            padding: 18px 0 4px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu portfólio</h1>
+        <p>Conheça um pouco sobre mim e meus interesses</p>
+        <p><strong>Aluno:</strong> Pedro Fukunaga Silva Fernandes | <strong>Turma:</strong> 2ºA</p>
+    </header>
+
+    <main>
+        <section class="quadro">
+            <h2>Sobre mim</h2>
+            <p>Olá! Este é meu portfólio pessoal. Aqui você pode conhecer um pouco sobre mim, meus projetos e meus interesses.</p>
+        </section>
+
+        <section class="quadro">
+            <h3>Meus projetos</h3>
+            <ul class="links">
+                <li>Página pessoal</li>
+                <li>Galeria de imagens</li>
+                <li>Estudos de HTML</li>
+                <li>Estudos de CSS</li>
+            </ul>
+        </section>
+
+        <section class="quadro">
+            <h3>Informações</h3>
+            <ul class="capitais">
+                <li>Aprendendo HTML</li>
+                <li>Aprendendo CSS</li>
+                <li>Desenvolvimento web</li>
+                <li>Criação de páginas</li>
+            </ul>
+        </section>
+
+        <section class="fotos">
+            <h3>Meus interesses</h3>
+            <ol class="emojis">
+                <li class="emoji-quadro"><h4>Família</h4><img src="imagens/familia.webp" alt="Emoji de família" title="Família"></li>
+            </ol>
+            <p class="legenda-movimento"><span>Meu portfólio</span></p>
+            <h4>Melhores momentos</h4>
+            <video controls title="Melhores momentos">
+                <source src="videos/videoplayback%20familia.mp4" type="video/mp4">
+                Seu navegador não consegue reproduzir este vídeo.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>Pedro Fukunaga Silva Fernandes - 2ºA</p>
+    </footer>
+</body>
+</html>

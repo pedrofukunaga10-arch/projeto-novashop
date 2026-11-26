@@ -16,11 +16,11 @@
       <a href="#inicio">Início</a>
       <a href="#produtos">Produtos</a>
       <a href="#sobre">Sobre</a>
-      <a href="#contato">Contato</a>
+      <a href="contato.html">Contato</a>
     </nav>
     <div class="header-actions">
       <input class="search" type="search" placeholder="Buscar" aria-label="Buscar">
-      <button class="cart" onclick="openCart()" aria-label="Carrinho">🛒</button>
+      <button class="cart" onclick="openCart()" aria-label="Carrinho">🛒 <span id="cart-count">0</span></button>
     </div>
   </header>
 
@@ -34,67 +34,7 @@
 
   <section id="produtos">
     <h2 class="titulo">Produtos em Destaque</h2>
-    <div class="grid">
-      <div class="card">
-        <div class="photo"><img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80" alt="Camiseta Premium"></div>
-        <div class="card-content">
-          <h3>Camiseta Premium</h3>
-          <p>100% algodão, confortável e moderna.</p>
-          <div class="price">R$ 79,90</div>
-          <button onclick="comprar('Camiseta Premium')">Comprar</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="photo"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Tênis Urban"></div>
-        <div class="card-content">
-          <h3>Tênis Urban</h3>
-          <p>Ideal para o dia a dia com máximo conforto.</p>
-          <div class="price">R$ 299,90</div>
-          <button onclick="comprar('Tênis Urban')">Comprar</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="photo"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80" alt="Smartphone X12"></div>
-        <div class="card-content">
-          <h3>Smartphone X12</h3>
-          <p>Desempenho, câmera incrível e bateria duradoura.</p>
-          <div class="price">R$ 2.399,00</div>
-          <button onclick="comprar('Smartphone X12')">Comprar</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="photo"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=80" alt="Notebook Ultra"></div>
-        <div class="card-content">
-          <h3>Notebook Ultra</h3>
-          <p>Perfeito para trabalho, estudos e lazer.</p>
-          <div class="price">R$ 4.799,00</div>
-          <button onclick="comprar('Notebook Ultra')">Comprar</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="photo"><img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80" alt="Relógio Smart"></div>
-        <div class="card-content">
-          <h3>Relógio Smart</h3>
-          <p>Monitoramento de saúde e notificações inteligentes.</p>
-          <div class="price">R$ 599,90</div>
-          <button onclick="comprar('Relógio Smart')">Comprar</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="photo"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80" alt="Jaqueta Street"></div>
-        <div class="card-content">
-          <h3>Jaqueta Street</h3>
-          <p>Estilo urbano com acabamento premium.</p>
-          <div class="price">R$ 229,90</div>
-          <button onclick="comprar('Jaqueta Street')">Comprar</button>
-        </div>
-      </div>
-    </div>
+    <div id="lista-produtos"></div>
   </section>
 
   <section id="sobre">
@@ -131,31 +71,27 @@
     </div>
   </section>
 
-  <section id="contato">
-    <h2 class="titulo">Fale Conosco</h2>
-    <div class="grid">
-      <div class="card">
-        <div class="card-content">
-          <h3>Entre em Contato</h3>
-          <form>
-            <input type="text" placeholder="Nome" required>
-            <input type="email" placeholder="E-mail" required>
-            <textarea placeholder="Mensagem" required></textarea>
-            <button type="submit">Enviar Mensagem</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <footer>
     <h2>UrbanNest Store</h2>
     <p>Moda • Tecnologia • Lifestyle</p>
     <p>📍 São Paulo - SP</p>
-    <p>📞 (11) 99999-9999</p>
-    <p>✉ contato@urbannest.com</p>
+    <p>📞 (17) 98152-3383</p>
+    <p>✉ robsonsenni818@gmail.com</p>
     <p>© 2026 UrbanNest. Todos os direitos reservados.</p>
   </footer>
+
+  <div class="cart-modal" id="cart-modal" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <button class="cart-close" onclick="closeCart()" aria-label="Fechar carrinho">&times;</button>
+      <h2 id="cart-title">Seu carrinho</h2>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <strong>Total</strong>
+        <strong id="cart-total">R$ 0,00</strong>
+      </div>
+      <button class="checkout" onclick="finalizarCompra()">Finalizar compra</button>
+    </div>
+  </div>
 
   <script src="js/main.js"></script>
 </body>

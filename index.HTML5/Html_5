@@ -1,0 +1,132 @@
+<!--
+Descricao: Exercícios da Aula 03 - Semântica na Web (HTML5)
+
+nome_arquivo: index.html5
+
+nome_exercicio: Atividade 03 - Estrutura Semântica e Organização
+
+nome_aluno: Pedro Fukunaga Silva Fernandes
+
+email_aluno: pedro.fernandes5@portalsesisp.org.br
+
+turma: 2°A
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Sobre Mim - HTML5 Semântico</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #eeeeee;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin: 20px 0;
+        }
+
+        section {
+            border: 2px solid black;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        article {
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #eeeeee;
+            padding: 15px;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>Minha Página Pessoal</h1>
+
+</header>
+
+
+<nav>
+
+    <a href="#sobre">Sobre Mim</a> |
+    <a href="#hobbies">Hobbies</a>
+
+</nav>
+
+
+
+<main>
+
+
+<section id="sobre" style="margin:20px;">
+
+    <h2>Sobre Mim</h2>
+
+    <p>
+        Meu nome é Seu Nome. Sou estudante e estou aprendendo
+        desenvolvimento web utilizando HTML5 e CSS.
+    </p>
+
+    <p>
+        Gosto de aprender novas tecnologias e criar páginas
+        utilizando estruturas organizadas.
+    </p>
+
+</section>
+
+
+
+<section id="hobbies" style="margin:20px;">
+
+    <h2>Meus Hobbies</h2>
+
+    <article>
+
+        <p>
+            Nos meus momentos livres gosto de jogar,
+            estudar e aprender coisas novas.
+        </p>
+
+    </article>
+
+</section>
+
+
+</main>
+
+
+
+<footer>
+
+    <p>
+        Página criada para a atividade da Aula 03.
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>

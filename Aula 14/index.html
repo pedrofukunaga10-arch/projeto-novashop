@@ -1,0 +1,88 @@
+
+<!--
+Descricao: Aula 14 - CSS para Formulários
+nome_arquivo: index.html
+nome_exercicio: Desafio - CSS para Formulários
+nome_aluno: Pedro Fukunaga Silva Fernandes
+email_aluno: pedro.fernandes5@portalsesisp.org.br
+turma: 2°A EM
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aula 14 - Formulários</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Aula 14 - Formulários</h1>
+
+        <p>Preencha os campos do formulário abaixo.</p>
+
+        <form id="formulario">
+
+            <label for="campo01">Campo 01 - Nome:</label>
+            <input
+                type="text"
+                id="campo01"
+                name="nome"
+                placeholder="Digite seu nome"
+                autofocus
+                required
+            >
+
+            <label for="campo02">Campo 02 - Sobrenome:</label>
+            <input
+                type="text"
+                id="campo02"
+                name="sobrenome"
+                placeholder="Digite seu sobrenome"
+                disabled
+            >
+
+            <button type="button" id="botaoHabilitar">
+                Habilitar campo 02
+            </button>
+
+            <label for="campo03">Campo 03 - E-mail:</label>
+            <input
+                type="email"
+                id="campo03"
+                name="email"
+                placeholder="Digite seu e-mail"
+                required
+            >
+
+            <label for="campo04">Campo 04 - Código:</label>
+            <input
+                type="text"
+                id="campo04"
+                name="codigo"
+                value="Campo somente para leitura"
+                readonly
+            >
+
+            <button type="submit" id="botaoEnviar">
+                Enviar formulário
+            </button>
+
+            <p id="mensagem"></p>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
